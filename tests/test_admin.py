@@ -6,7 +6,7 @@ from django import forms
 from django.contrib.admin.sites import AdminSite
 from django.db import models
 from django.test import RequestFactory, TestCase, override_settings
-from django.utils.translation import gettext_lazy
+from django.utils.functional import lazystr
 from django_json_widget.widgets import JSONEditorWidget
 
 from extra_settings.admin import SettingAdmin, SettingGroupFilter
@@ -41,7 +41,7 @@ GROUPED_DEFAULTS = [
         "name": "BILLING_LIMIT",
         "type": "int",
         "value": 1,
-        "group": gettext_lazy("Billing"),
+        "group": lazystr("Billing"),
     },
     {"name": "BILLING_RETRY", "type": "bool", "value": True, "group": "Billing"},
     {

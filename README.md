@@ -87,7 +87,8 @@ EXTRA_SETTINGS_SEARCH_DESCRIPTION = False
 
 ```python
 # if True, a sortable group column and a group list filter will be shown in the admin changelist,
-# using the "group" of the EXTRA_SETTINGS_DEFAULTS items (settings without it are listed as "No group")
+# using the "group" of the EXTRA_SETTINGS_DEFAULTS items (settings without it are listed as "No group"),
+# a lazy translated group is filtered and sorted by its translation in the current language
 EXTRA_SETTINGS_SHOW_GROUPS = False
 ```
 
